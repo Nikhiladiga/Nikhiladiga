@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Nikhil Adiga: an animated terminal that searches for a misspelled 'nikhl adga', corrects the typos, and ranks results about my role, experience, projects and writing.">
+  <img src="./assets/hero.svg" width="100%" alt="Nikhil Adiga: an animated terminal that searches for a misspelled 'nikhl adga', corrects the typos, and ranks results about my role, career, projects and writing.">
 </p>
 
 <p align="center">
@@ -43,5 +43,3 @@ infra       Docker · AWS · Linux
 ## `$ connect`
 
 The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/nikhil-adiga-493bb0183/). More about me at [nikhiladiga.in](https://nikhiladiga.in).
-
-<sub>The header is a hand-built animated SVG, made with <a href="./generate.py"><code>generate.py</code></a>. No GIFs, no JavaScript.</sub>

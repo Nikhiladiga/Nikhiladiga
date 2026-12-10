@@ -23,7 +23,7 @@ TAGLINE = "software engineer  ·  search / ai / developer tooling  ·  india"
 # (field, document, relevance score)
 RESULTS = [
     ("role",    "Software Engineer · Developer Experience @ Typesense", 0.99),
-    ("exp",     "6+ years shipping software in search, AI and tooling", 0.97),
+    ("career",  "6+ years · Sclera → Vinyl Equity → Typesense", 0.97),
     ("project", "create-typesense-app · search app scaffolds, 8 frameworks", 0.94),
     ("docs",    "typesense.org/docs · guides, migrations, reference code", 0.91),
     ("writing", "Semantic vs. Keyword vs. Hybrid Search", 0.88),
